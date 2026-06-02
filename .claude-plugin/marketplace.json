@@ -1,0 +1,33 @@
+{
+  "name": "git-skills",
+  "id": "git-skills",
+  "owner": {
+    "name": "ivogabriel19"
+  },
+  "metadata": {
+    "description": "Professional Git and GitHub workflow skills for Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "git-github-workflow",
+      "source": "./",
+      "description": "Professional Git and GitHub workflow conventions: Conventional Commits, GitHub Flow, PR hygiene, branch protection, history rewriting, and stack-agnostic CI",
+      "version": "1.0.0",
+      "author": {
+        "name": "ivogabriel19"
+      },
+      "keywords": [
+        "git",
+        "github",
+        "workflow",
+        "ci",
+        "conventional-commits",
+        "pull-requests",
+        "guidelines",
+        "best-practices"
+      ],
+      "category": "workflow"
+    }
+  ]
+}

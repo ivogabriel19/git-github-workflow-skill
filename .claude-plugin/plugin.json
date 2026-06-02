@@ -1,0 +1,11 @@
+{
+  "name": "git-github-workflow",
+  "description": "Professional Git and GitHub workflow conventions, including Conventional Commits, GitHub Flow, pull request hygiene, branch protection, history rewriting, and stack-agnostic CI configuration",
+  "version": "1.0.0",
+  "author": {
+    "name": "ivogabriel19"
+  },
+  "license": "MIT",
+  "keywords": ["git", "github", "workflow", "ci", "conventional-commits", "pull-requests", "guidelines", "best-practices"],
+  "skills": ["./skills/git-github-workflow"]
+}
